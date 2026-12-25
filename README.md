@@ -44,6 +44,13 @@ flowchart LR
 - **Visual planogram editor** with drafts and published versions
 - **Store map and metrics:** availability, planogram compliance, reaction and resolution times
 - **Inventory and point of sale**, with a ledger of stock movements and CSV catalog import
+  
+### Inventory and point of sale features
+
+- **Checkout** that validates stock and registers the sale in a single transaction
+- **Cash register sessions** with opening, closing and history
+- **Stock ledger (Kardex):** every movement records the user, reason, and stock before and after
+- **CSV catalog import** with a preview before saving
 
 ## Engineering decisions
 
